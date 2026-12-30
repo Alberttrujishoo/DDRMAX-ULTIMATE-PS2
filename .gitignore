@@ -5,22 +5,36 @@
 *.cue
 *.chd
 out/
-DDRMAX_ULTIMATE_BUILDER/out/
-!out/.keep
+DDRMAX_ULTIMATE_BUILDER/
 
-# ELF/artefactos derivados de la build
+# ELF/IRX/artefactos derivados de los juegos originales (no distribuir)
 *.elf
 *.ELF
-work/final_ddrmax.elf
-DDRMAX_ULTIMATE_BUILDER/work/final_ddrmax.elf
-
-# Runtime local de PCSX2/Watson (BIOS, memcards, estados, capturas)
-work/watson/Runtime/
-work/watson/captures/
-work/watson/states/
-work/watson/*.p2s
-work/watson/config*.json
+*.irx
+*.IRX
+*_SD_CALL.IRX
 
 # Python
 __pycache__/
 *.pyc
+
+# Directorios locales de desarrollo
+data/
+
+# work: solo se publican los datos necesarios para construir y auditar
+work/*
+!work/extract/
+!work/reports/
+work/extract/*
+!work/extract/union.json
+!work/extract/audio_map_JP.json
+work/reports/*
+!work/reports/build_ddrmax_info.json
+!work/reports/audit_ddrmax.log
+!work/reports/DDRMAX_ULTIMATE_informe.md
+
+# Scripts auxiliares de investigacion locales (no necesarios para crear la ISO)
+tools/audio_map.py
+tools/inspect_isos.py
+tools/inventory_ddrmax.py
+tools/mips_refs.py

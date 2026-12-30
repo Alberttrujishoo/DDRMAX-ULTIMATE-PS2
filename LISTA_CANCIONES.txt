@@ -1,0 +1,137 @@
+﻿﻿LISTA DE CANCIONES - DDRMAX ULTIMATE (101 canciones)
+ORDEN ACTUAL DE LA RUEDA DEL JUEGO (posicion 001 = primera cancion)
+
+COMO USAR ESTE DOCUMENTO
+========================
+- Cada linea de cancion tiene este formato:
+      POS | CATEGORIA | COLOR | ID | ORIGEN | TITULO
+- El orden de las lineas ES el orden de la rueda de Select Music:
+  la primera linea (001) es la primera cancion de la rueda y la ultima (101)
+  es la ultima. Este documento coincide con el orden actual del juego.
+- Para cambiar el orden: mueve las lineas (corta y pega) en el orden que
+  quieras y guarda el archivo. Despues reconstruye la ISO con:
+      python tools\build_ddrmax.py --out out\DDRMAX_ULTIMATE.iso
+  El builder lee LISTA_CANCIONES.txt por defecto, valida que esten las 101
+  canciones (IDs unicos, sin faltar ni sobrar) y aplica ESE orden exacto a la
+  rueda mediante la tabla de ranking y el parche de ordenacion del motor.
+- NO cambies el campo ID (codigo de la cancion) ni el TITULO.
+- Las lineas que empiezan por # se ignoran. POS se renumera al reconstruir.
+
+COLORES / CATEGORIAS VERIFICADOS EN EL MOTOR DDRMAX US
+=====================================================
+La funcion 0x176EC0 clasifica cada cancion con los flags de META (+0x2C) y
+el campo hide (+0x18), y los dibujantes 0x16015C / 0x16186C eligen la paleta:
+
+- VERDE (indice 1)   : hide=0 y flag 0x40000 -> canciones NUEVAS.
+- AZUL (indice 2)    : hide=0 sin flag 0x40000 -> canciones ANTIGUAS.
+- AMARILLO (indice 0): hide distinto de 0 -> ESPECIALES, DESBLOQUEABLES o CS.
+- ROJO (indice 5)    : flags 0x40 u 0x80 -> ESPECIALES (CANDY, MAX 300).
+- MORADO (indice 4)  : flag 0x200 -> soportada por el motor, 0 en este catalogo.
+- ARCOIRIS          : exclusivo de ROULETTE (la anade el juego al final, no
+                       esta en esta lista).
+
+EN ESTA ISO: 32 AMARILLAS (desbloqueables/CS), 67 VERDES (nuevas; 37 base US
++ 30 importadas JP), 2 ROJAS (CANDY, MAX 300), 0 AZULES. Todas visibles
+(desbloqueo por parche 0x177E50 sin borrar hide para conservar el amarillo).
+
+036 | NUEVA        | VERDE    | lovi   | JP (importada) | LOVIN' YOU(ROB SEARLE CLUB MIX)
+025 | NUEVA        | VERDE    | some   | JP (importada) | SOMEWHERE OVER THE RAINBOW
+010 | NUEVA        | VERDE    | offu   | JP (importada) | HIGHS OFF U(Scorccio XY Mix)
+016 | NUEVA        | VERDE    | true   | JP (importada) | true...(radio edit)
+005 | NUEVA        | VERDE    | wwwb   | JP (importada) | WWW.BLONDE GIRL(MOMO MIX)
+004 | NUEVA        | VERDE    | ordi   | US+JP         | ORDINARY WORLD
+058 | NUEVA        | VERDE    | byeb   | JP (importada) | BYE BYE BABY BALLOON
+014 | NUEVA        | VERDE    | onth   | JP (importada) | ON THE JAZZ
+032 | NUEVA        | VERDE    | cowg   | JP (importada) | COW GIRL
+048 | NUEVA        | VERDE    | ghos   | JP (importada) | GHOSTS(VINCENT DE MOOR REMIX)
+013 | NUEVA        | VERDE    | mira   | JP (importada) | MIRACLE
+009 | NUEVA        | VERDE    | fire   | JP (importada) | Firefly
+027 | NUEVA        | VERDE    | witc   | JP (importada) | WITCH DOCTOR(GIANTS TOONS VERSION)
+020 | NUEVA        | VERDE    | styl   | JP (importada) | DIVE(more deep & deeper style)
+059 | NUEVA        | VERDE    | groo   | JP (importada) | GROOVE
+033 | NUEVA        | VERDE    | itri   | JP (importada) | Do It Right
+019 | NUEVA        | VERDE    | shar   | US+JP         | Share My Love
+021 | NUEVA        | VERDE    | oyou   | JP (importada) | DO YOU REMEMBER ME
+007 | NUEVA        | VERDE    | look   | US+JP         | Look To The Sky
+026 | NUEVA        | VERDE    | tele   | JP (importada) | TELEPHONE OPERATOR(Club MIX)
+035 | NUEVA        | VERDE    | just   | JP (importada) | JUSTIFY MY LOVE
+015 | NUEVA        | VERDE    | cent   | JP (importada) | The Centre Of The Heart
+028 | NUEVA        | VERDE    | yozo   | JP (importada) | YOZORA NO MUKO
+034 | NUEVA        | VERDE    | imin   | JP (importada) | I'M IN THE MOOD FOR DANCING
+024 | NUEVA        | VERDE    | nori   | JP (importada) | NORI NORI NORI
+011 | NUEVA        | VERDE    | etsg   | JP (importada) | LET'S GROOVE
+050 | NUEVA        | VERDE    | twil   | JP (importada) | TWILIGHT ZONE(R-C Extended Club MIX)
+022 | NUEVA        | VERDE    | frec   | JP (importada) | FRECKLES(KCP Re-Edit)
+046 | NUEVA        | VERDE    | then   | JP (importada) | FLASH IN THE NIGHT
+023 | NUEVA        | VERDE    | mysw   | JP (importada) | MY SWEET DARLIN'
+012 | NUEVA        | VERDE    | lett   | US+JP         | Let the beat hit em!(CLASSIC R&B STYLE)
+049 | NUEVA        | VERDE    | sode   | JP (importada) | SO DEEP(PERFECT SPHERE REMIX)
+053 | NUEVA        | VERDE    | exot   | US+JP         | exotic ethnic
+047 | NUEVA        | VERDE    | ollo   | JP (importada) | FOLLOW ME
+045 | NUEVA        | VERDE    | fant   | JP (importada) | FANTASY
+042 | NUEVA        | VERDE    | midn   | US+JP         | Midnite Blaze
+065 | NUEVA        | VERDE    | heal   | US+JP         | Healing Vision(Angelic mix)
+039 | NUEVA        | VERDE    | roov   | US+JP         | Groove 2001
+067 | NUEVA        | VERDE    | orio   | US+JP         | ORION.78(civilization mix)
+070 | ANTIGUAS     | AZUL     | five   | US            | 5.1.1.
+062 | ANTIGUAS     | AZUL     | dunk   | US            | 22DUNK
+071 | ANTIGUAS     | AZUL     | abys   | US            | Abyss
+060 | ANTIGUAS     | AZUL     | star   | US            | AM-3P
+002 | ANTIGUAS     | AZUL     | baby   | US            | BABY BABY GIMME YOUR LOVE
+051 | ANTIGUAS     | AZUL     | bril2  | US            | BRILLIANT 2U(Orchestra-Groove)
+052 | ANTIGUAS     | AZUL     | brok   | US            | BROKEN MY HEART
+087 | ANTIGUAS     | AZUL     | cele   | US            | celebrate
+063 | ANTIGUAS     | AZUL     | inyo   | US            | DEEP IN YOU
+037 | ANTIGUAS     | AZUL     | ecst   | US            | ECSTASY
+096 | ANTIGUAS     | AZUL     | elec   | US            | Electro Tuned(the SubS mix)
+038 | ANTIGUAS     | AZUL     | eran   | US            | era(nostalmix)
+072 | ANTIGUAS     | AZUL     | gamb   | US            | GAMBOL
+097 | ANTIGUAS     | AZUL     | dgen   | US            | gentle stress(SENSUAL MIX)
+089 | ANTIGUAS     | AZUL     | getm   | US            | Get me in your sight(AMD CANCUN MIX)
+098 | ANTIGUAS     | AZUL     | dgra   | US            | GRADIUSIC CYBER(AMD G5 MIX)
+090 | ANTIGUAS     | AZUL     | feal   | US            | Healing Vision
+093 | ANTIGUAS     | AZUL     | olic   | US            | Holic
+076 | ANTIGUAS     | AZUL     | imfo   | US            | I'M FOR REAL
+075 | ANTIGUAS     | AZUL     | iwas   | US            | I Was The One
+061 | ANTIGUAS     | AZUL     | inse   | US            | INSERTiON
+006 | ANTIGUAS     | AZUL     | talk   | US            | Let's talk it over
+041 | ANTIGUAS     | AZUL     | agai   | US            | LOVE AGAIN TONIGHT(For Melissa MIX)
+099 | ANTIGUAS     | AZUL     | this   | US            | LOVE THIS FEELIN'
+054 | ANTIGUAS     | AZUL     | mats   | US            | MATSURI JAPAN
+017 | ANTIGUAS     | AZUL     | myge   | US            | MY GENERATION(Fat Beat Mix)
+094 | ANTIGUAS     | AZUL     | summ   | US            | MY SUMMER LOVE
+018 | ANTIGUAS     | AZUL     | lety   | US            | never let you down
+066 | ANTIGUAS     | AZUL     | pevo   | US            | PARANOIA EVOLUTION
+100 | ANTIGUAS     | AZUL     | cpar3  | US            | PARANOiA MAX(DIRTY MIX) -CLUB ANOTHER VER. 2-
+001 | ANTIGUAS     | AZUL     | reme   | US            | Remember You
+095 | ANTIGUAS     | AZUL     | rhyt   | US            | RHYTHM AND POLICE(K.O.G G3 Mix)
+064 | ANTIGUAS     | AZUL     | rugg   | US            | RUGGED ASH
+077 | ANTIGUAS     | AZUL     | sana   | US            | SANA MORETTE NE ENTE
+078 | ANTIGUAS     | AZUL     | sile   | US            | Silent Hill
+056 | ANTIGUAS     | AZUL     | stom   | US            | Stomp To My Beat
+043 | ANTIGUAS     | AZUL     | sync   | US            | SYNCHRONIZED LOVE(Red Monster Hyper Mix)
+044 | ANTIGUAS     | AZUL     | cube   | US            | THE CUBE
+101 | ANTIGUAS     | AZUL     | clim   | US            | TRIP MACHINE CLIMAX
+003 | DESBLOQUEABLE | AMARILLO | mcut   | US            | CUTIE CHASER(MORNING MIX)
+029 | DESBLOQUEABLE | AMARILLO | dark   | US            | Dark Black Forest(short trip)
+088 | DESBLOQUEABLE | AMARILLO | itr2   | US            | Do It Right(Harmonized 2Step Mix)
+074 | DESBLOQUEABLE | AMARILLO | bom2   | US            | DROP THE BOMB(System S.F. Mix)
+081 | DESBLOQUEABLE | AMARILLO | ddyn   | US            | DYNAMITE RAVE(Down Bird SOTA Mix)
+082 | DESBLOQUEABLE | AMARILLO | jamm   | US            | Jam & Marmalade
+040 | DESBLOQUEABLE | AMARILLO | ilik   | US            | I Like To Move It
+091 | DESBLOQUEABLE | AMARILLO | kind   | US+JP         | Kind Lady
+083 | DESBLOQUEABLE | AMARILLO | leth   | US            | Let the beat hit em!(BM II DX version)
+092 | DESBLOQUEABLE | AMARILLO | logi   | US            | LOGICAL DASH
+084 | DESBLOQUEABLE | AMARILLO | loo2   | US            | Look To The Sky(True Color Mix)
+008 | DESBLOQUEABLE | AMARILLO | peac   | US            | PEACE-OUT
+030 | DESBLOQUEABLE | AMARILLO | blas   | US            | OVERBLAST!!
+055 | DESBLOQUEABLE | AMARILLO | sand   | US            | Sandstorm
+073 | DESBLOQUEABLE | AMARILLO | secr   | US            | Secret Rendez-vous
+085 | DESBLOQUEABLE | AMARILLO | soin   | US+JP         | SO IN LOVE
+079 | DESBLOQUEABLE | AMARILLO | spin   | US            | Spin the disc
+057 | DESBLOQUEABLE | AMARILLO | morn   | US            | Take It To The Morning Light(Extended Vocal)
+080 | DESBLOQUEABLE | AMARILLO | shin   | US            | THE SHINING POLARIS
+031 | DESBLOQUEABLE | AMARILLO | ylea   | US            | You Leave Me Alone
+086 | NUEVA        | MORADO   | ruee   | US+JP         | true...(Trance Sunrise Mix)
+068 | ESPECIAL     | ROJO     | cand   | US+JP         | CANDY
+069 | ESPECIAL     | ROJO     | maxx   | US+JP         | MAX 300

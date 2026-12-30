@@ -1,57 +1,112 @@
 # DDRMAX ULTIMATE
 
-Proyecto independiente en `D:\DDRMAX ULTIMATE`: une en una ISO jugable de PS2
-las **71 canciones de DDRMAX US** (`SLUS_204.37`) y las **30 canciones exclusivas
-de DDRMAX JP** (`SLPM_621.54`) = **101 canciones**.
+Builder reproducible para crear `DDRMAX_ULTIMATE.iso`: una ISO jugable de PS2
+con **101 canciones** = 71 de **DDRMAX US** (`SLUS_204.37`, base) + 30 exclusivas
+de **DDRMAX JP** (`SLPM_621.54`, donante). Orden y colores personalizables desde
+`LISTA_CANCIONES.txt`.
 
-## Entregables
+Este repositorio **no incluye ISOs, BIOS ni assets propietarios**: el usuario
+aporta sus propias copias legales de las dos ISOs originales. Los datos ELF,
+audio, tablas `SD_CALL.IRX` y gráficos se leen siempre de esas ISOs de entrada
+(solo lectura).
 
-| Elemento | Ruta |
-|---|---|
-| ISO final | `out\DDRMAX_ULTIMATE.iso` |
-| Script para crear la ISO | `CREAR_ISO_DDRMAX_ULTIMATE.bat` / `tools\crear_iso_ultimate.py` |
-| Builder distribuible | `DDRMAX_ULTIMATE_BUILDER\` |
-| Lista editable (orden y color) | `LISTA_CANCIONES.txt` |
-| Auditoría | `tools\audit_ddrmax.py` → `work\reports\audit_ddrmax.log` |
-| Informe técnico | `work\reports\DDRMAX_ULTIMATE_informe.md` |
-| Datos de build | `work\reports\build_ddrmax_info.json` |
+## Crear la ISO (modo fácil)
 
-## Crear la ISO con tus discos DDRMAX US y JP
+Requisitos: Windows y Python 3.11 o superior (probado con Python 3.14); el build
+usa solo la biblioteca estándar. Aprox. 12 GB libres para ISO + temporales.
 
-Requisitos: Python 3.11+ y tus propias ISOs legales de DDRMAX US
-(`SLUS_204.37`) y DDRMAX JP (`SLPM_621.54`).
+1. Clona o descarga este repositorio.
+2. Haz doble clic en:
 
-Doble clic en:
+   ```
+   CREAR_ISO_DDRMAX_ULTIMATE.bat
+   ```
+
+3. Cuando lo pida, escribe o arrastra la ruta de:
+   - ISO de **DDRMAX US** (`SLUS_204.37`)
+   - ISO de **DDRMAX JP** (`SLPM_621.54`)
+4. El script valida las dos ISOs, construye la ISO, ejecuta la auditoría
+   automática y muestra tamaño + SHA-256.
+
+Salida por defecto: `out\DDRMAX_ULTIMATE.iso`.
+
+## Crear la ISO por línea de comandos
 
 ```
-CREAR_ISO_DDRMAX_ULTIMATE.bat
+python tools\crear_iso_ultimate.py --us-iso "D:\ruta\SLUS_204.37.DDRMAX US.iso" --jp-iso "D:\ruta\SLPM_621.54.DDRMAX JP.iso"
 ```
 
-O por consola:
+Opciones útiles:
 
 ```
-python tools\crear_iso_ultimate.py --us-iso "D:\ruta\DDRMAX US.iso" --jp-iso "D:\ruta\DDRMAX JP.iso"
+--out RUTA        ISO de salida (por defecto out\DDRMAX_ULTIMATE.iso)
+--force           sobrescribir la salida sin preguntar
 ```
 
-El script valida las dos ISOs, construye `out\DDRMAX_ULTIMATE.iso`, ejecuta la
-auditoría y muestra el SHA-256 final. También puedes usar el paquete
-`DDRMAX_ULTIMATE_BUILDER\` (incluye su propio lanzador
-`CREAR_ISO_DDRMAX_ULTIMATE.bat` y no contiene ISOs/BIOS/assets propietarios).
+También se puede usar el builder directamente:
 
-## Orden y colores
+```
+python tools\build_ddrmax.py --us-iso "..." --jp-iso "..." --out out\DDRMAX_ULTIMATE.iso
+python tools\audit_ddrmax.py --iso out\DDRMAX_ULTIMATE.iso --us-iso "..." --jp-iso "..."
+```
 
-Edita `LISTA_CANCIONES.txt`: el orden de las líneas es el orden de la rueda y la
-columna `COLOR` acepta `VERDE`, `AZUL`, `AMARILLO`, `MORADO` o `ROJO`. El builder
-valida los 101 IDs y los colores. Vuelve a ejecutar el script para reconstruir.
+## Orden y colores (`LISTA_CANCIONES.txt`)
 
-## Estado de la build actual
+`LISTA_CANCIONES.txt` es la fuente del orden y del color de las 101 canciones.
+Cada línea de canción tiene el formato:
+
+```
+POS | CATEGORIA | COLOR | ID | ORIGEN | TITULO
+```
+
+- El **orden de las líneas** es el orden exacto de la rueda de Select Music.
+- La columna **COLOR** acepta: `VERDE`, `AZUL`, `AMARILLO`, `MORADO`, `ROJO`.
+- No cambies el campo `ID`. Deben estar las 101 canciones, sin duplicados ni
+  faltas (el builder lo valida y aborta si hay errores).
+- Las líneas que empiezan por `#` se ignoran y `POS` se renumera al reconstruir.
+
+Ejemplo: mueve las líneas en Notepad, guarda y vuelve a ejecutar
+`CREAR_ISO_DDRMAX_ULTIMATE.bat` o `python tools\crear_iso_ultimate.py`.
+
+## Contenido
+
+```
+DDRMAX-ULTIMATE-PS2\
+  CREAR_ISO_DDRMAX_ULTIMATE.bat   lanzador interactivo para Windows
+  README.md                       este documento
+  requirements.txt                requisitos (solo biblioteca estándar)
+  LISTA_CANCIONES.txt             orden y color editables de las 101 canciones
+  ORDEN_CANCIONES.txt             documento de orden/color (formato histórico)
+  tools\crear_iso_ultimate.py     script que pide las dos ISOs y construye+audita
+  tools\build_ddrmax.py           builder principal
+  tools\audit_ddrmax.py           auditoría automática (imprime TODO OK)
+  tools\ddrmax_common.py          tablas/constantes de las ISOs originales
+  tools\make_order_doc.py         utilidad para ORDEN_CANCIONES.txt
+  ddrultimate\                    LZ Konami + lector ISO9660
+  work\extract\                   union.json, audio_map_JP.json (datos derivados)
+  work\reports\                   informe técnico y datos de build de referencia
+```
+
+## Referencia de la build actual
 
 - ISO: `out\DDRMAX_ULTIMATE.iso` — `1.414.350.848` bytes (690.601 sectores)
-- SHA-256: `f01023e5beb0175fc4e48a90fc7018982b7d96621e49704bce1d84a673f18930`
+- SHA-256 de referencia: `f01023e5beb0175fc4e48a90fc7018982b7d96621e49704bce1d84a673f18930`
 - Auditoría: `AUDITORIA DDRMAX ULTIMATE: TODO OK (1223 comprobaciones)`
-- 101 canciones visibles desde el arranque, con orden/colores personalizados,
-  fondos reales de las canciones JP y radar/dificultad corregidos.
-- No probada en hardware PS2 físico (solo PCSX2/Watson); no firmada como DVD
-  original (usar OPL/HDD/USB, MX4SIO, modchip, etc.).
+- La build es determinista: con las mismas ISOs y `LISTA_CANCIONES.txt` produce
+  el mismo SHA-256 (verificado desde una copia limpia del repositorio).
+
+Incluye: 101 canciones visibles desde el arranque (desbloqueo por parche
+`0x177E50` conservando el color de cada categoría), orden y color
+personalizados desde `LISTA_CANCIONES.txt`, fondos `s0` reales de las 30
+canciones JP, radar de dificultad corregido y niveles de pies.
+
+## Notas
+
+- No está firmada como DVD original de PS2; para hardware real usa un método de
+  carga homebrew/modchip (OPL por HDD/USB, MX4SIO, FreeMcBoot+HDL, etc.).
+  No se ha probado en hardware PS2 físico, solo en PCSX2/Watson.
+- No se distribuye ningún archivo propietario de los juegos originales.
+- El informe técnico completo está en
+  `work\reports\DDRMAX_ULTIMATE_informe.md`.
 
 # DDRMAX-ULTIMATE-PS2

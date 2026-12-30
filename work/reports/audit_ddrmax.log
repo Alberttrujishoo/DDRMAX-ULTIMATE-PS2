@@ -1,0 +1,1232 @@
+== ISO / layout ==
+  [OK] PVD/tamano ISO coherentes (690601 sectores)
+  [OK] FILEDATA.BIN con tamano extendido
+  [OK] SD.BIN con 30 previews nuevas
+  [OK] SD_CALL.IRX extendido
+  [OK] ELF del disco con tamano esperado
+  [OK] DSONG.BIN con tamano original
+  [OK] hash ISO registrado en build_ddrmax_info.json
+== ELF / segmento PH1 / blob ==
+  [OK] tabla de program headers estandar (0x34, 2 entradas)
+  [OK] PT_LOAD en 0x1f00000 con filesz=memsz=0xf0000
+  [OK] segmento al final del ELF
+  [OK] segmento termina en 0x1ff0000 <= TOP_END 0x1ff0000
+== META / previews / audio / timelines / listas ==
+  [OK] 30 canciones JP-only, 101 en total
+  [OK] META[71] base byeb
+  [OK] META[71] internal/order 72
+  [OK] META[71] mid 322
+  [OK] META[71] desbloqueada (hide=0)
+  [OK] preview[71] = 371 (SD 115)
+  [OK] audio[71] -> descriptor sintetico 0x1f04200
+  [OK] descriptor audio 0x7d1 con 2266 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x49815 con magia Svag
+  [OK] timeline ptr[71] = 0x1f04620
+  [OK] timeline data[71] coincide (19 frames)
+  [OK] timeline[71] dentro de frame_count US
+  [OK] META[72] base cowg
+  [OK] META[72] internal/order 73
+  [OK] META[72] mid 317
+  [OK] META[72] desbloqueada (hide=0)
+  [OK] preview[72] = 372 (SD 116)
+  [OK] audio[72] -> descriptor sintetico 0x1f04208
+  [OK] descriptor audio 0x7d2 con 2227 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4a0ef con magia Svag
+  [OK] timeline ptr[72] = 0x1f04648
+  [OK] timeline data[72] coincide (23 frames)
+  [OK] timeline[72] dentro de frame_count US
+  [OK] META[73] base styl
+  [OK] META[73] internal/order 74
+  [OK] META[73] mid 303
+  [OK] META[73] desbloqueada (hide=0)
+  [OK] preview[73] = 373 (SD 117)
+  [OK] audio[73] -> descriptor sintetico 0x1f04210
+  [OK] descriptor audio 0x7d3 con 2383 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4a9a2 con magia Svag
+  [OK] timeline ptr[73] = 0x1f04678
+  [OK] timeline data[73] coincide (43 frames)
+  [OK] timeline[73] dentro de frame_count US
+  [OK] META[74] base itri
+  [OK] META[74] internal/order 75
+  [OK] META[74] mid 301
+  [OK] META[74] desbloqueada (hide=0)
+  [OK] preview[74] = 374 (SD 118)
+  [OK] audio[74] -> descriptor sintetico 0x1f04218
+  [OK] descriptor audio 0x7d4 con 2318 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4b2f1 con magia Svag
+  [OK] timeline ptr[74] = 0x1f046d0
+  [OK] timeline data[74] coincide (26 frames)
+  [OK] timeline[74] dentro de frame_count US
+  [OK] META[75] base oyou
+  [OK] META[75] internal/order 76
+  [OK] META[75] mid 312
+  [OK] META[75] desbloqueada (hide=0)
+  [OK] preview[75] = 375 (SD 119)
+  [OK] audio[75] -> descriptor sintetico 0x1f04220
+  [OK] descriptor audio 0x7d5 con 2216 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4bbff con magia Svag
+  [OK] timeline ptr[75] = 0x1f04706
+  [OK] timeline data[75] coincide (24 frames)
+  [OK] timeline[75] dentro de frame_count US
+  [OK] META[76] base fant
+  [OK] META[76] internal/order 77
+  [OK] META[76] mid 310
+  [OK] META[76] desbloqueada (hide=0)
+  [OK] preview[76] = 376 (SD 120)
+  [OK] audio[76] -> descriptor sintetico 0x1f04228
+  [OK] descriptor audio 0x7d6 con 2216 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4c4a7 con magia Svag
+  [OK] timeline ptr[76] = 0x1f04738
+  [OK] timeline data[76] coincide (20 frames)
+  [OK] timeline[76] dentro de frame_count US
+  [OK] META[77] base fire
+  [OK] META[77] internal/order 78
+  [OK] META[77] mid 330
+  [OK] META[77] desbloqueada (hide=0)
+  [OK] preview[77] = 377 (SD 121)
+  [OK] audio[77] -> descriptor sintetico 0x1f04230
+  [OK] descriptor audio 0x7d7 con 2561 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4cd4f con magia Svag
+  [OK] timeline ptr[77] = 0x1f04762
+  [OK] timeline data[77] coincide (38 frames)
+  [OK] timeline[77] dentro de frame_count US
+  [OK] META[78] base then
+  [OK] META[78] internal/order 79
+  [OK] META[78] mid 323
+  [OK] META[78] desbloqueada (hide=0)
+  [OK] preview[78] = 378 (SD 122)
+  [OK] audio[78] -> descriptor sintetico 0x1f04238
+  [OK] descriptor audio 0x7d9 con 2282 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4d750 con magia Svag
+  [OK] timeline ptr[78] = 0x1f047b0
+  [OK] timeline data[78] coincide (30 frames)
+  [OK] timeline[78] dentro de frame_count US
+  [OK] META[79] base ollo
+  [OK] META[79] internal/order 80
+  [OK] META[79] mid 313
+  [OK] META[79] desbloqueada (hide=0)
+  [OK] preview[79] = 379 (SD 123)
+  [OK] audio[79] -> descriptor sintetico 0x1f04240
+  [OK] descriptor audio 0x7da con 2094 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4e03a con magia Svag
+  [OK] timeline ptr[79] = 0x1f047ee
+  [OK] timeline data[79] coincide (28 frames)
+  [OK] timeline[79] dentro de frame_count US
+  [OK] META[80] base frec
+  [OK] META[80] internal/order 81
+  [OK] META[80] mid 328
+  [OK] META[80] desbloqueada (hide=0)
+  [OK] preview[80] = 380 (SD 124)
+  [OK] audio[80] -> descriptor sintetico 0x1f04248
+  [OK] descriptor audio 0x7db con 2413 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4e868 con magia Svag
+  [OK] timeline ptr[80] = 0x1f04828
+  [OK] timeline data[80] coincide (34 frames)
+  [OK] timeline[80] dentro de frame_count US
+  [OK] META[81] base ghos
+  [OK] META[81] internal/order 82
+  [OK] META[81] mid 308
+  [OK] META[81] desbloqueada (hide=0)
+  [OK] preview[81] = 381 (SD 125)
+  [OK] audio[81] -> descriptor sintetico 0x1f04250
+  [OK] descriptor audio 0x7dc con 2315 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4f1d5 con magia Svag
+  [OK] timeline ptr[81] = 0x1f0486e
+  [OK] timeline data[81] coincide (16 frames)
+  [OK] timeline[81] dentro de frame_count US
+  [OK] META[82] base groo
+  [OK] META[82] internal/order 83
+  [OK] META[82] mid 211
+  [OK] META[82] desbloqueada (hide=0)
+  [OK] preview[82] = 382 (SD 126)
+  [OK] audio[82] -> descriptor sintetico 0x1f04258
+  [OK] descriptor audio 0x7dd con 2302 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x4fae0 con magia Svag
+  [OK] timeline ptr[82] = 0x1f04890
+  [OK] timeline data[82] coincide (32 frames)
+  [OK] timeline[82] dentro de frame_count US
+  [OK] META[83] base offu
+  [OK] META[83] internal/order 84
+  [OK] META[83] mid 314
+  [OK] META[83] desbloqueada (hide=0)
+  [OK] preview[83] = 383 (SD 127)
+  [OK] audio[83] -> descriptor sintetico 0x1f04260
+  [OK] descriptor audio 0x7de con 2216 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x503de con magia Svag
+  [OK] timeline ptr[83] = 0x1f048d2
+  [OK] timeline data[83] coincide (28 frames)
+  [OK] timeline[83] dentro de frame_count US
+  [OK] META[84] base imin
+  [OK] META[84] internal/order 85
+  [OK] META[84] mid 320
+  [OK] META[84] desbloqueada (hide=0)
+  [OK] preview[84] = 384 (SD 128)
+  [OK] audio[84] -> descriptor sintetico 0x1f04268
+  [OK] descriptor audio 0x7df con 2285 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x50c86 con magia Svag
+  [OK] timeline ptr[84] = 0x1f0490c
+  [OK] timeline data[84] coincide (70 frames)
+  [OK] timeline[84] dentro de frame_count US
+  [OK] META[85] base just
+  [OK] META[85] internal/order 86
+  [OK] META[85] mid 319
+  [OK] META[85] desbloqueada (hide=0)
+  [OK] preview[85] = 385 (SD 129)
+  [OK] audio[85] -> descriptor sintetico 0x1f04270
+  [OK] descriptor audio 0x7e1 con 2153 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x51573 con magia Svag
+  [OK] timeline ptr[85] = 0x1f0499a
+  [OK] timeline data[85] coincide (17 frames)
+  [OK] timeline[85] dentro de frame_count US
+  [OK] META[86] base etsg
+  [OK] META[86] internal/order 87
+  [OK] META[86] mid 321
+  [OK] META[86] desbloqueada (hide=0)
+  [OK] preview[86] = 386 (SD 130)
+  [OK] audio[86] -> descriptor sintetico 0x1f04278
+  [OK] descriptor audio 0x7e2 con 2167 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x51ddc con magia Svag
+  [OK] timeline ptr[86] = 0x1f049be
+  [OK] timeline data[86] coincide (13 frames)
+  [OK] timeline[86] dentro de frame_count US
+  [OK] META[87] base lovi
+  [OK] META[87] internal/order 88
+  [OK] META[87] mid 306
+  [OK] META[87] desbloqueada (hide=0)
+  [OK] preview[87] = 387 (SD 131)
+  [OK] audio[87] -> descriptor sintetico 0x1f04280
+  [OK] descriptor audio 0x7e3 con 2299 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x52653 con magia Svag
+  [OK] timeline ptr[87] = 0x1f049da
+  [OK] timeline data[87] coincide (10 frames)
+  [OK] timeline[87] dentro de frame_count US
+  [OK] META[88] base mira
+  [OK] META[88] internal/order 89
+  [OK] META[88] mid 315
+  [OK] META[88] desbloqueada (hide=0)
+  [OK] preview[88] = 388 (SD 132)
+  [OK] audio[88] -> descriptor sintetico 0x1f04288
+  [OK] descriptor audio 0x7e4 con 2216 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x52f4e con magia Svag
+  [OK] timeline ptr[88] = 0x1f049f0
+  [OK] timeline data[88] coincide (27 frames)
+  [OK] timeline[88] dentro de frame_count US
+  [OK] META[89] base mysw
+  [OK] META[89] internal/order 90
+  [OK] META[89] mid 327
+  [OK] META[89] desbloqueada (hide=0)
+  [OK] preview[89] = 389 (SD 133)
+  [OK] audio[89] -> descriptor sintetico 0x1f04290
+  [OK] descriptor audio 0x7e5 con 1970 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x537f6 con magia Svag
+  [OK] timeline ptr[89] = 0x1f04a28
+  [OK] timeline data[89] coincide (38 frames)
+  [OK] timeline[89] dentro de frame_count US
+  [OK] META[90] base nori
+  [OK] META[90] internal/order 91
+  [OK] META[90] mid 304
+  [OK] META[90] desbloqueada (hide=0)
+  [OK] preview[90] = 390 (SD 134)
+  [OK] audio[90] -> descriptor sintetico 0x1f04298
+  [OK] descriptor audio 0x7e6 con 1921 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x53fa8 con magia Svag
+  [OK] timeline ptr[90] = 0x1f04a76
+  [OK] timeline data[90] coincide (38 frames)
+  [OK] timeline[90] dentro de frame_count US
+  [OK] META[91] base onth
+  [OK] META[91] internal/order 92
+  [OK] META[91] mid 302
+  [OK] META[91] desbloqueada (hide=0)
+  [OK] preview[91] = 391 (SD 135)
+  [OK] audio[91] -> descriptor sintetico 0x1f042a0
+  [OK] descriptor audio 0x7e7 con 2464 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x54729 con magia Svag
+  [OK] timeline ptr[91] = 0x1f04ac4
+  [OK] timeline data[91] coincide (22 frames)
+  [OK] timeline[91] dentro de frame_count US
+  [OK] META[92] base sode
+  [OK] META[92] internal/order 93
+  [OK] META[92] mid 329
+  [OK] META[92] desbloqueada (hide=0)
+  [OK] preview[92] = 392 (SD 136)
+  [OK] audio[92] -> descriptor sintetico 0x1f042a8
+  [OK] descriptor audio 0x7e9 con 2364 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x550c9 con magia Svag
+  [OK] timeline ptr[92] = 0x1f04af2
+  [OK] timeline data[92] coincide (22 frames)
+  [OK] timeline[92] dentro de frame_count US
+  [OK] META[93] base some
+  [OK] META[93] internal/order 94
+  [OK] META[93] mid 309
+  [OK] META[93] desbloqueada (hide=0)
+  [OK] preview[93] = 393 (SD 137)
+  [OK] audio[93] -> descriptor sintetico 0x1f042b0
+  [OK] descriptor audio 0x7ea con 2364 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x55a05 con magia Svag
+  [OK] timeline ptr[93] = 0x1f04b20
+  [OK] timeline data[93] coincide (12 frames)
+  [OK] timeline[93] dentro de frame_count US
+  [OK] META[94] base tele
+  [OK] META[94] internal/order 95
+  [OK] META[94] mid 318
+  [OK] META[94] desbloqueada (hide=0)
+  [OK] preview[94] = 394 (SD 138)
+  [OK] audio[94] -> descriptor sintetico 0x1f042b8
+  [OK] descriptor audio 0x7eb con 2364 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x56341 con magia Svag
+  [OK] timeline ptr[94] = 0x1f04b3a
+  [OK] timeline data[94] coincide (39 frames)
+  [OK] timeline[94] dentro de frame_count US
+  [OK] META[95] base cent
+  [OK] META[95] internal/order 96
+  [OK] META[95] mid 305
+  [OK] META[95] desbloqueada (hide=0)
+  [OK] preview[95] = 395 (SD 139)
+  [OK] audio[95] -> descriptor sintetico 0x1f042c0
+  [OK] descriptor audio 0x7ec con 2315 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x56c7d con magia Svag
+  [OK] timeline ptr[95] = 0x1f04b8a
+  [OK] timeline data[95] coincide (45 frames)
+  [OK] timeline[95] dentro de frame_count US
+  [OK] META[96] base true
+  [OK] META[96] internal/order 97
+  [OK] META[96] mid 326
+  [OK] META[96] desbloqueada (hide=0)
+  [OK] preview[96] = 396 (SD 140)
+  [OK] audio[96] -> descriptor sintetico 0x1f042c8
+  [OK] descriptor audio 0x7ed con 2411 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x57588 con magia Svag
+  [OK] timeline ptr[96] = 0x1f04be6
+  [OK] timeline data[96] coincide (21 frames)
+  [OK] timeline[96] dentro de frame_count US
+  [OK] META[97] base twil
+  [OK] META[97] internal/order 98
+  [OK] META[97] mid 316
+  [OK] META[97] desbloqueada (hide=0)
+  [OK] preview[97] = 397 (SD 141)
+  [OK] audio[97] -> descriptor sintetico 0x1f042d0
+  [OK] descriptor audio 0x7ee con 2315 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x57ef3 con magia Svag
+  [OK] timeline ptr[97] = 0x1f04c12
+  [OK] timeline data[97] coincide (55 frames)
+  [OK] timeline[97] dentro de frame_count US
+  [OK] META[98] base witc
+  [OK] META[98] internal/order 99
+  [OK] META[98] mid 311
+  [OK] META[98] desbloqueada (hide=0)
+  [OK] preview[98] = 398 (SD 142)
+  [OK] audio[98] -> descriptor sintetico 0x1f042d8
+  [OK] descriptor audio 0x7ef con 2403 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x587fe con magia Svag
+  [OK] timeline ptr[98] = 0x1f04c82
+  [OK] timeline data[98] coincide (45 frames)
+  [OK] timeline[98] dentro de frame_count US
+  [OK] META[99] base wwwb
+  [OK] META[99] internal/order 100
+  [OK] META[99] mid 324
+  [OK] META[99] desbloqueada (hide=0)
+  [OK] preview[99] = 399 (SD 143)
+  [OK] audio[99] -> descriptor sintetico 0x1f042e0
+  [OK] descriptor audio 0x7f1 con 2051 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x59161 con magia Svag
+  [OK] timeline ptr[99] = 0x1f04cde
+  [OK] timeline data[99] coincide (93 frames)
+  [OK] timeline[99] dentro de frame_count US
+  [OK] META[100] base yozo
+  [OK] META[100] internal/order 101
+  [OK] META[100] mid 331
+  [OK] META[100] desbloqueada (hide=0)
+  [OK] preview[100] = 400 (SD 144)
+  [OK] audio[100] -> descriptor sintetico 0x1f042e8
+  [OK] descriptor audio 0x7f2 con 1970 bloques (SVAG)
+  [OK] SVAG en FILEDATA offset 0x59964 con magia Svag
+  [OK] timeline ptr[100] = 0x1f04d9a
+  [OK] timeline data[100] coincide (35 frames)
+  [OK] timeline[100] dentro de frame_count US
+  [OK] lista 0 registro 71 = byeb
+  [OK] lista 0 registro 71 internal
+  [OK] lista 0 registro 72 = cowg
+  [OK] lista 0 registro 72 internal
+  [OK] lista 0 registro 73 = styl
+  [OK] lista 0 registro 73 internal
+  [OK] lista 0 registro 74 = itri
+  [OK] lista 0 registro 74 internal
+  [OK] lista 0 registro 75 = oyou
+  [OK] lista 0 registro 75 internal
+  [OK] lista 0 registro 76 = fant
+  [OK] lista 0 registro 76 internal
+  [OK] lista 0 registro 77 = fire
+  [OK] lista 0 registro 77 internal
+  [OK] lista 0 registro 78 = then
+  [OK] lista 0 registro 78 internal
+  [OK] lista 0 registro 79 = ollo
+  [OK] lista 0 registro 79 internal
+  [OK] lista 0 registro 80 = frec
+  [OK] lista 0 registro 80 internal
+  [OK] lista 0 registro 81 = ghos
+  [OK] lista 0 registro 81 internal
+  [OK] lista 0 registro 82 = groo
+  [OK] lista 0 registro 82 internal
+  [OK] lista 0 registro 83 = offu
+  [OK] lista 0 registro 83 internal
+  [OK] lista 0 registro 84 = imin
+  [OK] lista 0 registro 84 internal
+  [OK] lista 0 registro 85 = just
+  [OK] lista 0 registro 85 internal
+  [OK] lista 0 registro 86 = etsg
+  [OK] lista 0 registro 86 internal
+  [OK] lista 0 registro 87 = lovi
+  [OK] lista 0 registro 87 internal
+  [OK] lista 0 registro 88 = mira
+  [OK] lista 0 registro 88 internal
+  [OK] lista 0 registro 89 = mysw
+  [OK] lista 0 registro 89 internal
+  [OK] lista 0 registro 90 = nori
+  [OK] lista 0 registro 90 internal
+  [OK] lista 0 registro 91 = onth
+  [OK] lista 0 registro 91 internal
+  [OK] lista 0 registro 92 = sode
+  [OK] lista 0 registro 92 internal
+  [OK] lista 0 registro 93 = some
+  [OK] lista 0 registro 93 internal
+  [OK] lista 0 registro 94 = tele
+  [OK] lista 0 registro 94 internal
+  [OK] lista 0 registro 95 = cent
+  [OK] lista 0 registro 95 internal
+  [OK] lista 0 registro 96 = true
+  [OK] lista 0 registro 96 internal
+  [OK] lista 0 registro 97 = twil
+  [OK] lista 0 registro 97 internal
+  [OK] lista 0 registro 98 = witc
+  [OK] lista 0 registro 98 internal
+  [OK] lista 0 registro 99 = wwwb
+  [OK] lista 0 registro 99 internal
+  [OK] lista 0 registro 100 = yozo
+  [OK] lista 0 registro 100 internal
+  [OK] lista 1 registro 71 = byeb
+  [OK] lista 1 registro 71 internal
+  [OK] lista 1 registro 72 = cowg
+  [OK] lista 1 registro 72 internal
+  [OK] lista 1 registro 73 = styl
+  [OK] lista 1 registro 73 internal
+  [OK] lista 1 registro 74 = itri
+  [OK] lista 1 registro 74 internal
+  [OK] lista 1 registro 75 = oyou
+  [OK] lista 1 registro 75 internal
+  [OK] lista 1 registro 76 = fant
+  [OK] lista 1 registro 76 internal
+  [OK] lista 1 registro 77 = fire
+  [OK] lista 1 registro 77 internal
+  [OK] lista 1 registro 78 = then
+  [OK] lista 1 registro 78 internal
+  [OK] lista 1 registro 79 = ollo
+  [OK] lista 1 registro 79 internal
+  [OK] lista 1 registro 80 = frec
+  [OK] lista 1 registro 80 internal
+  [OK] lista 1 registro 81 = ghos
+  [OK] lista 1 registro 81 internal
+  [OK] lista 1 registro 82 = groo
+  [OK] lista 1 registro 82 internal
+  [OK] lista 1 registro 83 = offu
+  [OK] lista 1 registro 83 internal
+  [OK] lista 1 registro 84 = imin
+  [OK] lista 1 registro 84 internal
+  [OK] lista 1 registro 85 = just
+  [OK] lista 1 registro 85 internal
+  [OK] lista 1 registro 86 = etsg
+  [OK] lista 1 registro 86 internal
+  [OK] lista 1 registro 87 = lovi
+  [OK] lista 1 registro 87 internal
+  [OK] lista 1 registro 88 = mira
+  [OK] lista 1 registro 88 internal
+  [OK] lista 1 registro 89 = mysw
+  [OK] lista 1 registro 89 internal
+  [OK] lista 1 registro 90 = nori
+  [OK] lista 1 registro 90 internal
+  [OK] lista 1 registro 91 = onth
+  [OK] lista 1 registro 91 internal
+  [OK] lista 1 registro 92 = sode
+  [OK] lista 1 registro 92 internal
+  [OK] lista 1 registro 93 = some
+  [OK] lista 1 registro 93 internal
+  [OK] lista 1 registro 94 = tele
+  [OK] lista 1 registro 94 internal
+  [OK] lista 1 registro 95 = cent
+  [OK] lista 1 registro 95 internal
+  [OK] lista 1 registro 96 = true
+  [OK] lista 1 registro 96 internal
+  [OK] lista 1 registro 97 = twil
+  [OK] lista 1 registro 97 internal
+  [OK] lista 1 registro 98 = witc
+  [OK] lista 1 registro 98 internal
+  [OK] lista 1 registro 99 = wwwb
+  [OK] lista 1 registro 99 internal
+  [OK] lista 1 registro 100 = yozo
+  [OK] lista 1 registro 100 internal
+  [OK] lista 2 registro 71 = byeb
+  [OK] lista 2 registro 71 internal
+  [OK] lista 2 registro 72 = cowg
+  [OK] lista 2 registro 72 internal
+  [OK] lista 2 registro 73 = styl
+  [OK] lista 2 registro 73 internal
+  [OK] lista 2 registro 74 = itri
+  [OK] lista 2 registro 74 internal
+  [OK] lista 2 registro 75 = oyou
+  [OK] lista 2 registro 75 internal
+  [OK] lista 2 registro 76 = fant
+  [OK] lista 2 registro 76 internal
+  [OK] lista 2 registro 77 = fire
+  [OK] lista 2 registro 77 internal
+  [OK] lista 2 registro 78 = then
+  [OK] lista 2 registro 78 internal
+  [OK] lista 2 registro 79 = ollo
+  [OK] lista 2 registro 79 internal
+  [OK] lista 2 registro 80 = frec
+  [OK] lista 2 registro 80 internal
+  [OK] lista 2 registro 81 = ghos
+  [OK] lista 2 registro 81 internal
+  [OK] lista 2 registro 82 = groo
+  [OK] lista 2 registro 82 internal
+  [OK] lista 2 registro 83 = offu
+  [OK] lista 2 registro 83 internal
+  [OK] lista 2 registro 84 = imin
+  [OK] lista 2 registro 84 internal
+  [OK] lista 2 registro 85 = just
+  [OK] lista 2 registro 85 internal
+  [OK] lista 2 registro 86 = etsg
+  [OK] lista 2 registro 86 internal
+  [OK] lista 2 registro 87 = lovi
+  [OK] lista 2 registro 87 internal
+  [OK] lista 2 registro 88 = mira
+  [OK] lista 2 registro 88 internal
+  [OK] lista 2 registro 89 = mysw
+  [OK] lista 2 registro 89 internal
+  [OK] lista 2 registro 90 = nori
+  [OK] lista 2 registro 90 internal
+  [OK] lista 2 registro 91 = onth
+  [OK] lista 2 registro 91 internal
+  [OK] lista 2 registro 92 = sode
+  [OK] lista 2 registro 92 internal
+  [OK] lista 2 registro 93 = some
+  [OK] lista 2 registro 93 internal
+  [OK] lista 2 registro 94 = tele
+  [OK] lista 2 registro 94 internal
+  [OK] lista 2 registro 95 = cent
+  [OK] lista 2 registro 95 internal
+  [OK] lista 2 registro 96 = true
+  [OK] lista 2 registro 96 internal
+  [OK] lista 2 registro 97 = twil
+  [OK] lista 2 registro 97 internal
+  [OK] lista 2 registro 98 = witc
+  [OK] lista 2 registro 98 internal
+  [OK] lista 2 registro 99 = wwwb
+  [OK] lista 2 registro 99 internal
+  [OK] lista 2 registro 100 = yozo
+  [OK] lista 2 registro 100 internal
+  [OK] lista 3 registro 71 = byeb
+  [OK] lista 3 registro 71 internal
+  [OK] lista 3 registro 72 = cowg
+  [OK] lista 3 registro 72 internal
+  [OK] lista 3 registro 73 = styl
+  [OK] lista 3 registro 73 internal
+  [OK] lista 3 registro 74 = itri
+  [OK] lista 3 registro 74 internal
+  [OK] lista 3 registro 75 = oyou
+  [OK] lista 3 registro 75 internal
+  [OK] lista 3 registro 76 = fant
+  [OK] lista 3 registro 76 internal
+  [OK] lista 3 registro 77 = fire
+  [OK] lista 3 registro 77 internal
+  [OK] lista 3 registro 78 = then
+  [OK] lista 3 registro 78 internal
+  [OK] lista 3 registro 79 = ollo
+  [OK] lista 3 registro 79 internal
+  [OK] lista 3 registro 80 = frec
+  [OK] lista 3 registro 80 internal
+  [OK] lista 3 registro 81 = ghos
+  [OK] lista 3 registro 81 internal
+  [OK] lista 3 registro 82 = groo
+  [OK] lista 3 registro 82 internal
+  [OK] lista 3 registro 83 = offu
+  [OK] lista 3 registro 83 internal
+  [OK] lista 3 registro 84 = imin
+  [OK] lista 3 registro 84 internal
+  [OK] lista 3 registro 85 = just
+  [OK] lista 3 registro 85 internal
+  [OK] lista 3 registro 86 = etsg
+  [OK] lista 3 registro 86 internal
+  [OK] lista 3 registro 87 = lovi
+  [OK] lista 3 registro 87 internal
+  [OK] lista 3 registro 88 = mira
+  [OK] lista 3 registro 88 internal
+  [OK] lista 3 registro 89 = mysw
+  [OK] lista 3 registro 89 internal
+  [OK] lista 3 registro 90 = nori
+  [OK] lista 3 registro 90 internal
+  [OK] lista 3 registro 91 = onth
+  [OK] lista 3 registro 91 internal
+  [OK] lista 3 registro 92 = sode
+  [OK] lista 3 registro 92 internal
+  [OK] lista 3 registro 93 = some
+  [OK] lista 3 registro 93 internal
+  [OK] lista 3 registro 94 = tele
+  [OK] lista 3 registro 94 internal
+  [OK] lista 3 registro 95 = cent
+  [OK] lista 3 registro 95 internal
+  [OK] lista 3 registro 96 = true
+  [OK] lista 3 registro 96 internal
+  [OK] lista 3 registro 97 = twil
+  [OK] lista 3 registro 97 internal
+  [OK] lista 3 registro 98 = witc
+  [OK] lista 3 registro 98 internal
+  [OK] lista 3 registro 99 = wwwb
+  [OK] lista 3 registro 99 internal
+  [OK] lista 3 registro 100 = yozo
+  [OK] lista 3 registro 100 internal
+  [OK] lista 4 registro 71 = byeb
+  [OK] lista 4 registro 71 internal
+  [OK] lista 4 registro 72 = cowg
+  [OK] lista 4 registro 72 internal
+  [OK] lista 4 registro 73 = styl
+  [OK] lista 4 registro 73 internal
+  [OK] lista 4 registro 74 = itri
+  [OK] lista 4 registro 74 internal
+  [OK] lista 4 registro 75 = oyou
+  [OK] lista 4 registro 75 internal
+  [OK] lista 4 registro 76 = fant
+  [OK] lista 4 registro 76 internal
+  [OK] lista 4 registro 77 = fire
+  [OK] lista 4 registro 77 internal
+  [OK] lista 4 registro 78 = then
+  [OK] lista 4 registro 78 internal
+  [OK] lista 4 registro 79 = ollo
+  [OK] lista 4 registro 79 internal
+  [OK] lista 4 registro 80 = frec
+  [OK] lista 4 registro 80 internal
+  [OK] lista 4 registro 81 = ghos
+  [OK] lista 4 registro 81 internal
+  [OK] lista 4 registro 82 = groo
+  [OK] lista 4 registro 82 internal
+  [OK] lista 4 registro 83 = offu
+  [OK] lista 4 registro 83 internal
+  [OK] lista 4 registro 84 = imin
+  [OK] lista 4 registro 84 internal
+  [OK] lista 4 registro 85 = just
+  [OK] lista 4 registro 85 internal
+  [OK] lista 4 registro 86 = etsg
+  [OK] lista 4 registro 86 internal
+  [OK] lista 4 registro 87 = lovi
+  [OK] lista 4 registro 87 internal
+  [OK] lista 4 registro 88 = mira
+  [OK] lista 4 registro 88 internal
+  [OK] lista 4 registro 89 = mysw
+  [OK] lista 4 registro 89 internal
+  [OK] lista 4 registro 90 = nori
+  [OK] lista 4 registro 90 internal
+  [OK] lista 4 registro 91 = onth
+  [OK] lista 4 registro 91 internal
+  [OK] lista 4 registro 92 = sode
+  [OK] lista 4 registro 92 internal
+  [OK] lista 4 registro 93 = some
+  [OK] lista 4 registro 93 internal
+  [OK] lista 4 registro 94 = tele
+  [OK] lista 4 registro 94 internal
+  [OK] lista 4 registro 95 = cent
+  [OK] lista 4 registro 95 internal
+  [OK] lista 4 registro 96 = true
+  [OK] lista 4 registro 96 internal
+  [OK] lista 4 registro 97 = twil
+  [OK] lista 4 registro 97 internal
+  [OK] lista 4 registro 98 = witc
+  [OK] lista 4 registro 98 internal
+  [OK] lista 4 registro 99 = wwwb
+  [OK] lista 4 registro 99 internal
+  [OK] lista 4 registro 100 = yozo
+  [OK] lista 4 registro 100 internal
+  [OK] lista 5 registro 71 = byeb
+  [OK] lista 5 registro 71 internal
+  [OK] lista 5 registro 72 = cowg
+  [OK] lista 5 registro 72 internal
+  [OK] lista 5 registro 73 = styl
+  [OK] lista 5 registro 73 internal
+  [OK] lista 5 registro 74 = itri
+  [OK] lista 5 registro 74 internal
+  [OK] lista 5 registro 75 = oyou
+  [OK] lista 5 registro 75 internal
+  [OK] lista 5 registro 76 = fant
+  [OK] lista 5 registro 76 internal
+  [OK] lista 5 registro 77 = fire
+  [OK] lista 5 registro 77 internal
+  [OK] lista 5 registro 78 = then
+  [OK] lista 5 registro 78 internal
+  [OK] lista 5 registro 79 = ollo
+  [OK] lista 5 registro 79 internal
+  [OK] lista 5 registro 80 = frec
+  [OK] lista 5 registro 80 internal
+  [OK] lista 5 registro 81 = ghos
+  [OK] lista 5 registro 81 internal
+  [OK] lista 5 registro 82 = groo
+  [OK] lista 5 registro 82 internal
+  [OK] lista 5 registro 83 = offu
+  [OK] lista 5 registro 83 internal
+  [OK] lista 5 registro 84 = imin
+  [OK] lista 5 registro 84 internal
+  [OK] lista 5 registro 85 = just
+  [OK] lista 5 registro 85 internal
+  [OK] lista 5 registro 86 = etsg
+  [OK] lista 5 registro 86 internal
+  [OK] lista 5 registro 87 = lovi
+  [OK] lista 5 registro 87 internal
+  [OK] lista 5 registro 88 = mira
+  [OK] lista 5 registro 88 internal
+  [OK] lista 5 registro 89 = mysw
+  [OK] lista 5 registro 89 internal
+  [OK] lista 5 registro 90 = nori
+  [OK] lista 5 registro 90 internal
+  [OK] lista 5 registro 91 = onth
+  [OK] lista 5 registro 91 internal
+  [OK] lista 5 registro 92 = sode
+  [OK] lista 5 registro 92 internal
+  [OK] lista 5 registro 93 = some
+  [OK] lista 5 registro 93 internal
+  [OK] lista 5 registro 94 = tele
+  [OK] lista 5 registro 94 internal
+  [OK] lista 5 registro 95 = cent
+  [OK] lista 5 registro 95 internal
+  [OK] lista 5 registro 96 = true
+  [OK] lista 5 registro 96 internal
+  [OK] lista 5 registro 97 = twil
+  [OK] lista 5 registro 97 internal
+  [OK] lista 5 registro 98 = witc
+  [OK] lista 5 registro 98 internal
+  [OK] lista 5 registro 99 = wwwb
+  [OK] lista 5 registro 99 internal
+  [OK] lista 5 registro 100 = yozo
+  [OK] lista 5 registro 100 internal
+  [OK] lista 6 registro 71 = byeb
+  [OK] lista 6 registro 71 internal
+  [OK] lista 6 registro 72 = cowg
+  [OK] lista 6 registro 72 internal
+  [OK] lista 6 registro 73 = styl
+  [OK] lista 6 registro 73 internal
+  [OK] lista 6 registro 74 = itri
+  [OK] lista 6 registro 74 internal
+  [OK] lista 6 registro 75 = oyou
+  [OK] lista 6 registro 75 internal
+  [OK] lista 6 registro 76 = fant
+  [OK] lista 6 registro 76 internal
+  [OK] lista 6 registro 77 = fire
+  [OK] lista 6 registro 77 internal
+  [OK] lista 6 registro 78 = then
+  [OK] lista 6 registro 78 internal
+  [OK] lista 6 registro 79 = ollo
+  [OK] lista 6 registro 79 internal
+  [OK] lista 6 registro 80 = frec
+  [OK] lista 6 registro 80 internal
+  [OK] lista 6 registro 81 = ghos
+  [OK] lista 6 registro 81 internal
+  [OK] lista 6 registro 82 = groo
+  [OK] lista 6 registro 82 internal
+  [OK] lista 6 registro 83 = offu
+  [OK] lista 6 registro 83 internal
+  [OK] lista 6 registro 84 = imin
+  [OK] lista 6 registro 84 internal
+  [OK] lista 6 registro 85 = just
+  [OK] lista 6 registro 85 internal
+  [OK] lista 6 registro 86 = etsg
+  [OK] lista 6 registro 86 internal
+  [OK] lista 6 registro 87 = lovi
+  [OK] lista 6 registro 87 internal
+  [OK] lista 6 registro 88 = mira
+  [OK] lista 6 registro 88 internal
+  [OK] lista 6 registro 89 = mysw
+  [OK] lista 6 registro 89 internal
+  [OK] lista 6 registro 90 = nori
+  [OK] lista 6 registro 90 internal
+  [OK] lista 6 registro 91 = onth
+  [OK] lista 6 registro 91 internal
+  [OK] lista 6 registro 92 = sode
+  [OK] lista 6 registro 92 internal
+  [OK] lista 6 registro 93 = some
+  [OK] lista 6 registro 93 internal
+  [OK] lista 6 registro 94 = tele
+  [OK] lista 6 registro 94 internal
+  [OK] lista 6 registro 95 = cent
+  [OK] lista 6 registro 95 internal
+  [OK] lista 6 registro 96 = true
+  [OK] lista 6 registro 96 internal
+  [OK] lista 6 registro 97 = twil
+  [OK] lista 6 registro 97 internal
+  [OK] lista 6 registro 98 = witc
+  [OK] lista 6 registro 98 internal
+  [OK] lista 6 registro 99 = wwwb
+  [OK] lista 6 registro 99 internal
+  [OK] lista 6 registro 100 = yozo
+  [OK] lista 6 registro 100 internal
+  [OK] lista 7 registro 71 = byeb
+  [OK] lista 7 registro 71 internal
+  [OK] lista 7 registro 72 = cowg
+  [OK] lista 7 registro 72 internal
+  [OK] lista 7 registro 73 = styl
+  [OK] lista 7 registro 73 internal
+  [OK] lista 7 registro 74 = itri
+  [OK] lista 7 registro 74 internal
+  [OK] lista 7 registro 75 = oyou
+  [OK] lista 7 registro 75 internal
+  [OK] lista 7 registro 76 = fant
+  [OK] lista 7 registro 76 internal
+  [OK] lista 7 registro 77 = fire
+  [OK] lista 7 registro 77 internal
+  [OK] lista 7 registro 78 = then
+  [OK] lista 7 registro 78 internal
+  [OK] lista 7 registro 79 = ollo
+  [OK] lista 7 registro 79 internal
+  [OK] lista 7 registro 80 = frec
+  [OK] lista 7 registro 80 internal
+  [OK] lista 7 registro 81 = ghos
+  [OK] lista 7 registro 81 internal
+  [OK] lista 7 registro 82 = groo
+  [OK] lista 7 registro 82 internal
+  [OK] lista 7 registro 83 = offu
+  [OK] lista 7 registro 83 internal
+  [OK] lista 7 registro 84 = imin
+  [OK] lista 7 registro 84 internal
+  [OK] lista 7 registro 85 = just
+  [OK] lista 7 registro 85 internal
+  [OK] lista 7 registro 86 = etsg
+  [OK] lista 7 registro 86 internal
+  [OK] lista 7 registro 87 = lovi
+  [OK] lista 7 registro 87 internal
+  [OK] lista 7 registro 88 = mira
+  [OK] lista 7 registro 88 internal
+  [OK] lista 7 registro 89 = mysw
+  [OK] lista 7 registro 89 internal
+  [OK] lista 7 registro 90 = nori
+  [OK] lista 7 registro 90 internal
+  [OK] lista 7 registro 91 = onth
+  [OK] lista 7 registro 91 internal
+  [OK] lista 7 registro 92 = sode
+  [OK] lista 7 registro 92 internal
+  [OK] lista 7 registro 93 = some
+  [OK] lista 7 registro 93 internal
+  [OK] lista 7 registro 94 = tele
+  [OK] lista 7 registro 94 internal
+  [OK] lista 7 registro 95 = cent
+  [OK] lista 7 registro 95 internal
+  [OK] lista 7 registro 96 = true
+  [OK] lista 7 registro 96 internal
+  [OK] lista 7 registro 97 = twil
+  [OK] lista 7 registro 97 internal
+  [OK] lista 7 registro 98 = witc
+  [OK] lista 7 registro 98 internal
+  [OK] lista 7 registro 99 = wwwb
+  [OK] lista 7 registro 99 internal
+  [OK] lista 7 registro 100 = yozo
+  [OK] lista 7 registro 100 internal
+  [OK] lista 8 registro 71 = byeb
+  [OK] lista 8 registro 71 internal
+  [OK] lista 8 registro 72 = cowg
+  [OK] lista 8 registro 72 internal
+  [OK] lista 8 registro 73 = styl
+  [OK] lista 8 registro 73 internal
+  [OK] lista 8 registro 74 = itri
+  [OK] lista 8 registro 74 internal
+  [OK] lista 8 registro 75 = oyou
+  [OK] lista 8 registro 75 internal
+  [OK] lista 8 registro 76 = fant
+  [OK] lista 8 registro 76 internal
+  [OK] lista 8 registro 77 = fire
+  [OK] lista 8 registro 77 internal
+  [OK] lista 8 registro 78 = then
+  [OK] lista 8 registro 78 internal
+  [OK] lista 8 registro 79 = ollo
+  [OK] lista 8 registro 79 internal
+  [OK] lista 8 registro 80 = frec
+  [OK] lista 8 registro 80 internal
+  [OK] lista 8 registro 81 = ghos
+  [OK] lista 8 registro 81 internal
+  [OK] lista 8 registro 82 = groo
+  [OK] lista 8 registro 82 internal
+  [OK] lista 8 registro 83 = offu
+  [OK] lista 8 registro 83 internal
+  [OK] lista 8 registro 84 = imin
+  [OK] lista 8 registro 84 internal
+  [OK] lista 8 registro 85 = just
+  [OK] lista 8 registro 85 internal
+  [OK] lista 8 registro 86 = etsg
+  [OK] lista 8 registro 86 internal
+  [OK] lista 8 registro 87 = lovi
+  [OK] lista 8 registro 87 internal
+  [OK] lista 8 registro 88 = mira
+  [OK] lista 8 registro 88 internal
+  [OK] lista 8 registro 89 = mysw
+  [OK] lista 8 registro 89 internal
+  [OK] lista 8 registro 90 = nori
+  [OK] lista 8 registro 90 internal
+  [OK] lista 8 registro 91 = onth
+  [OK] lista 8 registro 91 internal
+  [OK] lista 8 registro 92 = sode
+  [OK] lista 8 registro 92 internal
+  [OK] lista 8 registro 93 = some
+  [OK] lista 8 registro 93 internal
+  [OK] lista 8 registro 94 = tele
+  [OK] lista 8 registro 94 internal
+  [OK] lista 8 registro 95 = cent
+  [OK] lista 8 registro 95 internal
+  [OK] lista 8 registro 96 = true
+  [OK] lista 8 registro 96 internal
+  [OK] lista 8 registro 97 = twil
+  [OK] lista 8 registro 97 internal
+  [OK] lista 8 registro 98 = witc
+  [OK] lista 8 registro 98 internal
+  [OK] lista 8 registro 99 = wwwb
+  [OK] lista 8 registro 99 internal
+  [OK] lista 8 registro 100 = yozo
+  [OK] lista 8 registro 100 internal
+  [OK] META US[0] intacta (incluido hide)
+  [OK] META US[1] intacta (incluido hide)
+  [OK] META US[2] intacta (incluido hide)
+  [OK] META US[3] intacta (incluido hide)
+  [OK] META US[4] intacta (incluido hide)
+  [OK] META US[5] intacta (incluido hide)
+  [OK] META US[6] intacta (incluido hide)
+  [OK] META US[7] intacta (incluido hide)
+  [OK] META US[8] intacta (incluido hide)
+  [OK] META US[9] intacta (incluido hide)
+  [OK] META US[10] intacta (incluido hide)
+  [OK] META US[11] intacta (incluido hide)
+  [OK] META US[12] intacta (incluido hide)
+  [OK] META US[13] intacta (incluido hide)
+  [OK] META US[14] intacta (incluido hide)
+  [OK] META US[15] intacta (incluido hide)
+  [OK] META US[16] intacta (incluido hide)
+  [OK] META US[17] intacta (incluido hide)
+  [OK] META US[18] intacta (incluido hide)
+  [OK] META US[19] intacta (incluido hide)
+  [OK] META US[20] intacta (incluido hide)
+  [OK] META US[21] intacta (incluido hide)
+  [OK] META US[22] intacta (incluido hide)
+  [OK] META US[23] intacta (incluido hide)
+  [OK] META US[24] intacta (incluido hide)
+  [OK] META US[25] intacta (incluido hide)
+  [OK] META US[26] intacta (incluido hide)
+  [OK] META US[27] intacta (incluido hide)
+  [OK] META US[28] intacta (incluido hide)
+  [OK] META US[29] intacta (incluido hide)
+  [OK] META US[30] intacta (incluido hide)
+  [OK] META US[31] intacta (incluido hide)
+  [OK] META US[32] intacta (incluido hide)
+  [OK] META US[33] intacta (incluido hide)
+  [OK] META US[34] intacta (incluido hide)
+  [OK] META US[35] intacta (incluido hide)
+  [OK] META US[36] intacta (incluido hide)
+  [OK] META US[37] intacta (incluido hide)
+  [OK] META US[38] intacta (incluido hide)
+  [OK] META US[39] intacta (incluido hide)
+  [OK] META US[40] intacta (incluido hide)
+  [OK] META US[41] intacta (incluido hide)
+  [OK] META US[42] intacta (incluido hide)
+  [OK] META US[43] intacta (incluido hide)
+  [OK] META US[44] intacta (incluido hide)
+  [OK] META US[45] intacta (incluido hide)
+  [OK] META US[46] intacta (incluido hide)
+  [OK] META US[47] intacta (incluido hide)
+  [OK] META US[48] intacta (incluido hide)
+  [OK] META US[49] intacta (incluido hide)
+  [OK] META US[50] intacta (incluido hide)
+  [OK] META US[51] intacta (incluido hide)
+  [OK] META US[52] intacta (incluido hide)
+  [OK] META US[53] intacta (incluido hide)
+  [OK] META US[54] intacta (incluido hide)
+  [OK] META US[55] intacta (incluido hide)
+  [OK] META US[56] intacta (incluido hide)
+  [OK] META US[57] intacta (incluido hide)
+  [OK] META US[58] intacta (incluido hide)
+  [OK] META US[59] intacta (incluido hide)
+  [OK] META US[60] intacta (incluido hide)
+  [OK] META US[61] intacta (incluido hide)
+  [OK] META US[62] intacta (incluido hide)
+  [OK] META US[63] intacta (incluido hide)
+  [OK] META US[64] intacta (incluido hide)
+  [OK] META US[65] intacta (incluido hide)
+  [OK] META US[66] intacta (incluido hide)
+  [OK] META US[67] intacta (incluido hide)
+  [OK] META US[68] intacta (incluido hide)
+  [OK] META US[69] intacta (incluido hide)
+  [OK] META US[70] intacta (incluido hide)
+  [OK] funcion de desbloqueo 0x177e50 parcheada a return 1
+  [OK] reparto de categorias de color: rojo=2 amarillo=32 verde=67 azul=0
+  [OK] audio US[0] intacto
+  [OK] audio US[1] intacto
+  [OK] audio US[2] intacto
+  [OK] audio US[3] intacto
+  [OK] audio US[4] intacto
+  [OK] audio US[5] intacto
+  [OK] audio US[6] intacto
+  [OK] audio US[7] intacto
+  [OK] audio US[8] intacto
+  [OK] audio US[9] intacto
+  [OK] audio US[10] intacto
+  [OK] audio US[11] intacto
+  [OK] audio US[12] intacto
+  [OK] audio US[13] intacto
+  [OK] audio US[14] intacto
+  [OK] audio US[15] intacto
+  [OK] audio US[16] intacto
+  [OK] audio US[17] intacto
+  [OK] audio US[18] intacto
+  [OK] audio US[19] intacto
+  [OK] audio US[20] intacto
+  [OK] audio US[21] intacto
+  [OK] audio US[22] intacto
+  [OK] audio US[23] intacto
+  [OK] audio US[24] intacto
+  [OK] audio US[25] intacto
+  [OK] audio US[26] intacto
+  [OK] audio US[27] intacto
+  [OK] audio US[28] intacto
+  [OK] audio US[29] intacto
+  [OK] audio US[30] intacto
+  [OK] audio US[31] intacto
+  [OK] audio US[32] intacto
+  [OK] audio US[33] intacto
+  [OK] audio US[34] intacto
+  [OK] audio US[35] intacto
+  [OK] audio US[36] intacto
+  [OK] audio US[37] intacto
+  [OK] audio US[38] intacto
+  [OK] audio US[39] intacto
+  [OK] audio US[40] intacto
+  [OK] audio US[41] intacto
+  [OK] audio US[42] intacto
+  [OK] audio US[43] intacto
+  [OK] audio US[44] intacto
+  [OK] audio US[45] intacto
+  [OK] audio US[46] intacto
+  [OK] audio US[47] intacto
+  [OK] audio US[48] intacto
+  [OK] audio US[49] intacto
+  [OK] audio US[50] intacto
+  [OK] audio US[51] intacto
+  [OK] audio US[52] intacto
+  [OK] audio US[53] intacto
+  [OK] audio US[54] intacto
+  [OK] audio US[55] intacto
+  [OK] audio US[56] intacto
+  [OK] audio US[57] intacto
+  [OK] audio US[58] intacto
+  [OK] audio US[59] intacto
+  [OK] audio US[60] intacto
+  [OK] audio US[61] intacto
+  [OK] audio US[62] intacto
+  [OK] audio US[63] intacto
+  [OK] audio US[64] intacto
+  [OK] audio US[65] intacto
+  [OK] audio US[66] intacto
+  [OK] audio US[67] intacto
+  [OK] audio US[68] intacto
+  [OK] audio US[69] intacto
+  [OK] audio US[70] intacto
+  [OK] tabla BGM US intacta
+== packs chart/script/label ==
+  [OK] label pack 0xAE3000..0xf2c000 <= 0xF2C000
+  [OK] chart pack no pisa el script pack
+  [OK] script pack termina <= heap base 0xF9F000
+  [OK] blob s0 LOW1 presente en FILEDATA (0x99000 B)
+  [OK] blob s0 LOW2 presente en FILEDATA (0x3b000 B)
+  [OK] builder registro el orden de LISTA_CANCIONES.txt
+  [OK] tabla RANK_VA coincide exactamente con el orden de LISTA_CANCIONES.txt
+  [OK] cueva de ordenacion presente en LOW2 con clave 100-rank
+  [OK] parche de orden en 0x1672e8 -> 0x19b8080
+  [OK] IDs de LISTA_CANCIONES.txt leidos con color
+  [OK] tabla COLOR_TABLE_VA coincide con la columna COLOR del documento
+  [OK] funcion 0x176ec0 parcheada para usar COLOR_TABLE_VA
+  [OK] colores del documento validos: AMARILLO=20, AZUL=39, MORADO=1, ROJO=2, VERDE=39
+  [OK] descriptor s0 #1 en TOP coherente con FILEDATA
+  [OK] descriptor s0 #2 en TOP coherente con FILEDATA
+  [OK] state 10 del cargador salta al stub de arranque en TOP
+  [OK] stub de arranque presente en TOP (2 llamadas a 0x1131d0: LOW1 y LOW2)
+  [OK] META[71] byeb: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[71] byeb: ratings US single=0x963 double=0x963
+  [OK] META[72] cowg: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[72] cowg: ratings US single=0x853 double=0x743
+  [OK] META[73] styl: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[73] styl: ratings US single=0x753 double=0x652
+  [OK] META[74] itri: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[74] itri: ratings US single=0x754 double=0x854
+  [OK] META[75] oyou: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[75] oyou: ratings US single=0x852 double=0x952
+  [OK] META[76] fant: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[76] fant: ratings US single=0x953 double=0x961
+  [OK] META[77] fire: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[77] fire: ratings US single=0x751 double=0x852
+  [OK] META[78] then: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[78] then: ratings US single=0x953 double=0x953
+  [OK] META[79] ollo: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[79] ollo: ratings US single=0x863 double=0x863
+  [OK] META[80] frec: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[80] frec: ratings US single=0x753 double=0x854
+  [OK] META[81] ghos: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[81] ghos: ratings US single=0x863 double=0x853
+  [OK] META[82] groo: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[82] groo: ratings US single=0x864 double=0x863
+  [OK] META[83] offu: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[83] offu: ratings US single=0x751 double=0x852
+  [OK] META[84] imin: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[84] imin: ratings US single=0x853 double=0x743
+  [OK] META[85] just: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[85] just: ratings US single=0x952 double=0x743
+  [OK] META[86] etsg: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[86] etsg: ratings US single=0x652 double=0x743
+  [OK] META[87] lovi: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[87] lovi: ratings US single=0x862 double=0x853
+  [OK] META[88] mira: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[88] mira: ratings US single=0x752 double=0x852
+  [OK] META[89] mysw: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[89] mysw: ratings US single=0x843 double=0x854
+  [OK] META[90] nori: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[90] nori: ratings US single=0x753 double=0x853
+  [OK] META[91] onth: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[91] onth: ratings US single=0x752 double=0x753
+  [OK] META[92] sode: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[92] sode: ratings US single=0x953 double=0x962
+  [OK] META[93] some: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[93] some: ratings US single=0x753 double=0x753
+  [OK] META[94] tele: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[94] tele: ratings US single=0x753 double=0x753
+  [OK] META[95] cent: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[95] cent: ratings US single=0x752 double=0x752
+  [OK] META[96] true: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[96] true: ratings US single=0x752 double=0x753
+  [OK] META[97] twil: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[97] twil: ratings US single=0x953 double=0x853
+  [OK] META[98] witc: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[98] witc: ratings US single=0x843 double=0x862
+  [OK] META[99] wwwb: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[99] wwwb: ratings US single=0x741 double=0x742
+  [OK] META[100] yozo: bloque radar JP 0x1c..0x63 copiado completo
+  [OK] META[100] yozo: ratings US single=0x852 double=0x942
+  [OK] chart: tabla con 101 entradas
+  [OK] chart: chunk 0 en offset 404
+  [OK] chart: 101 chunks resuelven y decodifican correctamente
+  [OK] script: tabla con 101 entradas
+  [OK] script: chunk 0 en offset 404
+  [OK] script: 101 chunks resuelven y decodifican correctamente
+  [OK] label: tabla con 101 entradas
+  [OK] label: chunk 0 en offset 404
+  [OK] label: 101 chunks resuelven y decodifican correctamente
+  [OK] 30 etiquetas nuevas: s1 (fila) y s2 (banner) son los streams reales de JP
+  [OK] 30 etiquetas nuevas: cada una enlaza su propio stream s0 real de JP
+  [OK] reparto s0: 9 en TOP (segmento ELF) + 21 en huecos bajos (blob de arranque)
+== SD.BIN / SD_CALL.IRX ==
+  [OK] SD.BIN empieza con SVAG original
+  [OK] preview SD[115] = SVAG en offset 0x565c000
+  [OK] preview SD[116] = SVAG en offset 0x571b800
+  [OK] preview SD[117] = SVAG en offset 0x57db000
+  [OK] preview SD[118] = SVAG en offset 0x589a800
+  [OK] preview SD[119] = SVAG en offset 0x595a000
+  [OK] preview SD[120] = SVAG en offset 0x5a19800
+  [OK] preview SD[121] = SVAG en offset 0x5ad9000
+  [OK] preview SD[122] = SVAG en offset 0x5b98800
+  [OK] preview SD[123] = SVAG en offset 0x5c58000
+  [OK] preview SD[124] = SVAG en offset 0x5d17800
+  [OK] preview SD[125] = SVAG en offset 0x5dd7000
+  [OK] preview SD[126] = SVAG en offset 0x5e96800
+  [OK] preview SD[127] = SVAG en offset 0x5f56000
+  [OK] preview SD[128] = SVAG en offset 0x6015800
+  [OK] preview SD[129] = SVAG en offset 0x60d5000
+  [OK] preview SD[130] = SVAG en offset 0x6194800
+  [OK] preview SD[131] = SVAG en offset 0x6254000
+  [OK] preview SD[132] = SVAG en offset 0x6313800
+  [OK] preview SD[133] = SVAG en offset 0x63d3000
+  [OK] preview SD[134] = SVAG en offset 0x6492800
+  [OK] preview SD[135] = SVAG en offset 0x6552000
+  [OK] preview SD[136] = SVAG en offset 0x6611800
+  [OK] preview SD[137] = SVAG en offset 0x66d1000
+  [OK] preview SD[138] = SVAG en offset 0x6790800
+  [OK] preview SD[139] = SVAG en offset 0x6850000
+  [OK] preview SD[140] = SVAG en offset 0x690f800
+  [OK] preview SD[141] = SVAG en offset 0x69cf000
+  [OK] preview SD[142] = SVAG en offset 0x6a8e800
+  [OK] preview SD[143] = SVAG en offset 0x6b4e000
+  [OK] preview SD[144] = SVAG en offset 0x6c0d800
+  [OK] SD_CALL.IRX es un ELF
+  [OK] tabla SD_CALL: entrada 0 vacia
+  [OK] SD_CALL entrada 115 = (44216, 383, 127)
+  [OK] SD_CALL entrada 116 = (44599, 383, 127)
+  [OK] SD_CALL entrada 117 = (44982, 383, 127)
+  [OK] SD_CALL entrada 118 = (45365, 383, 127)
+  [OK] SD_CALL entrada 119 = (45748, 383, 127)
+  [OK] SD_CALL entrada 120 = (46131, 383, 127)
+  [OK] SD_CALL entrada 121 = (46514, 383, 127)
+  [OK] SD_CALL entrada 122 = (46897, 383, 127)
+  [OK] SD_CALL entrada 123 = (47280, 383, 127)
+  [OK] SD_CALL entrada 124 = (47663, 383, 127)
+  [OK] SD_CALL entrada 125 = (48046, 383, 127)
+  [OK] SD_CALL entrada 126 = (48429, 383, 127)
+  [OK] SD_CALL entrada 127 = (48812, 383, 127)
+  [OK] SD_CALL entrada 128 = (49195, 383, 127)
+  [OK] SD_CALL entrada 129 = (49578, 383, 127)
+  [OK] SD_CALL entrada 130 = (49961, 383, 127)
+  [OK] SD_CALL entrada 131 = (50344, 383, 127)
+  [OK] SD_CALL entrada 132 = (50727, 383, 127)
+  [OK] SD_CALL entrada 133 = (51110, 383, 127)
+  [OK] SD_CALL entrada 134 = (51493, 383, 127)
+  [OK] SD_CALL entrada 135 = (51876, 383, 127)
+  [OK] SD_CALL entrada 136 = (52259, 383, 127)
+  [OK] SD_CALL entrada 137 = (52642, 383, 127)
+  [OK] SD_CALL entrada 138 = (53025, 383, 127)
+  [OK] SD_CALL entrada 139 = (53408, 383, 127)
+  [OK] SD_CALL entrada 140 = (53791, 383, 127)
+  [OK] SD_CALL entrada 141 = (54174, 383, 127)
+  [OK] SD_CALL entrada 142 = (54557, 383, 127)
+  [OK] SD_CALL entrada 143 = (54940, 383, 127)
+  [OK] SD_CALL entrada 144 = (55323, 383, 127)
+  [OK] SD_CALL entradas restantes a cero
+  [OK] SD_CALL: 115 entradas originales intactas
+== parches ELF clave ==
+  [OK] parche imm16 0x115170 = 0xa800
+  [OK] parche imm16 0x177190 = 0xa7fc
+  [OK] parche imm16 0x177198 = 0xa800
+  [OK] parche imm16 0x1a6b68 = 0x0
+  [OK] parche imm16 0x1a6b7c = 0x200
+  [OK] slti canciones 0x161fe4 = 101
+  [OK] slti canciones 0x162024 = 101
+  [OK] slti canciones 0x177ad0 = 101
+  [OK] slti canciones 0x17b74c = 101
+  [OK] slti canciones 0x17ddfc = 101
+  [OK] slti canciones 0x196268 = 101
+  [OK] slti canciones 0x1a7084 = 101
+  [OK] slti canciones 0x1c7434 = 101
+  [OK] slti canciones 0x1d60bc = 101
+  [OK] slti canciones 0x1d60f0 = 101
+  [OK] slti canciones 0x1dd3dc = 101
+  [OK] slti canciones 0x1df83c = 101
+  [OK] slti canciones 0x1dfa48 = 101
+  [OK] slti canciones 0x1dfc70 = 101
+  [OK] slti canciones 0x1f9034 = 101
+  [OK] slti canciones 0x1fda98 = 101
+  [OK] slti capacidad META 0x12ba10 = 128
+  [OK] slti capacidad META 0x12baa0 = 128
+  [OK] slti capacidad META 0x176e28 = 128
+  [OK] slti capacidad META 0x176e40 = 128
+  [OK] slti capacidad META 0x176e9c = 128
+  [OK] init tabla internal->META con 128 entradas
+  [OK] ref META (0x176df8,0x176e00)
+  [OK] ref META (0x176e50,0x176e58)
+  [OK] ref META (0x176e78,0x176e7c)
+  [OK] ref META (0x176f94,0x176fa8)
+  [OK] ref META (0x177a6c,0x177a74)
+  [OK] ref META (0x177c2c,0x177b2c)
+  [OK] ref META (0x177d10,0x177d18)
+  [OK] ref META (0x177da4,0x177dac)
+  [OK] ref tabla previews
+  [OK] ref tabla BGM
+  [OK] ref tabla timelines
+  [OK] ref tabla audio (0x1a6ca0,0x1a6cac)
+  [OK] ref tabla audio (0x1a6cf0,0x1a6cfc)
+  [OK] audio/BGM en el mismo banco 64K con low16 sin signo
+== ORDEN_CANCIONES.txt ==
+  [OK] ORDEN_CANCIONES.txt coincide con la build
+
+AUDITORIA DDRMAX ULTIMATE: TODO OK (1223 comprobaciones)
