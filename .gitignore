@@ -1,0 +1,26 @@
+# ISOs y volcados de discos (no distribuir)
+*.iso
+*.ISO
+*.bin
+*.cue
+*.chd
+out/
+DDRMAX_ULTIMATE_BUILDER/out/
+!out/.keep
+
+# ELF/artefactos derivados de la build
+*.elf
+*.ELF
+work/final_ddrmax.elf
+DDRMAX_ULTIMATE_BUILDER/work/final_ddrmax.elf
+
+# Runtime local de PCSX2/Watson (BIOS, memcards, estados, capturas)
+work/watson/Runtime/
+work/watson/captures/
+work/watson/states/
+work/watson/*.p2s
+work/watson/config*.json
+
+# Python
+__pycache__/
+*.pyc
