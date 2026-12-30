@@ -1,5 +1,7 @@
 # DDRMAX ULTIMATE
 
+Language: [Español](README.md) | [English](README_EN.md)
+
 Builder reproducible para crear `DDRMAX_ULTIMATE.iso`: una ISO jugable de PS2
 con **101 canciones** = 71 de **DDRMAX US** (`SLUS_204.37`, base) + 30 exclusivas
 de **DDRMAX JP** (`SLPM_621.54`, donante). Orden y colores personalizables desde
@@ -74,6 +76,7 @@ Ejemplo: mueve las líneas en Notepad, guarda y vuelve a ejecutar
 DDRMAX-ULTIMATE-PS2\
   CREAR_ISO_DDRMAX_ULTIMATE.bat   lanzador interactivo para Windows
   README.md                       este documento
+  README_EN.md                    versión en inglés de este documento
   requirements.txt                requisitos (solo biblioteca estándar)
   LISTA_CANCIONES.txt             orden y color editables de las 101 canciones
   ORDEN_CANCIONES.txt             documento de orden/color (formato histórico)
