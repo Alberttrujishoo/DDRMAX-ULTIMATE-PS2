@@ -20,6 +20,7 @@ __pycache__/
 
 # Directorios locales de desarrollo
 data/
+release/
 
 # work: solo se publican los datos necesarios para construir y auditar
 work/*
